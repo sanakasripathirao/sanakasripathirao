@@ -7,6 +7,8 @@ decision, not a notebook that ends in a chart.
 **Looking for:** a paid Data Analyst / Data Science internship — remote, or Chennai /
 Bengaluru on-site.
 
+**[Portfolio →](https://sanakasripathirao.github.io)** · everything on one page, with the numbers.
+
 ---
 
 ### What I've built
@@ -36,7 +38,7 @@ script re-runs the whole analysis in about a minute.
 ### Tools
 
 `Python` `SQL (MySQL, SQLite)` `Pandas` `NumPy` `scikit-learn` `Power BI` `Excel`
-`Matplotlib` `D3.js` `Git` `Jupyter`
+`Matplotlib` `Git` `Jupyter`
 
 ### Elsewhere
 
