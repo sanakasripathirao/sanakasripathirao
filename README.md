@@ -27,11 +27,12 @@ with 53.9% of late orders scoring 1–2 stars against 9.2% on time — on an 8.1
 against an estimate padded by 11 days. Includes the confounded result I caught and re-tested
 (z = −2.59, p = 0.0096).
 
-**[Data Job Market: What Postings Ask For](https://github.com/sanakasripathirao/data-job-market)** · `Python` `REST API` `regex`
-**650 live data-role postings** pulled from a job API and scored against a 47-tool
-dictionary. The title predicts the stack: analyst postings name **SQL (36%), Excel (29%) and
-Power BI (26%)**, while engineer postings name **Python (70%) and AWS (47%)**. The pull
-script re-runs the whole analysis in about a minute.
+**[InternShield: Live Internship Discovery & Scam Screening](https://github.com/sanakasripathirao/internshield)** · `Python` `FastAPI` `scikit-learn`
+A live platform that pulls **current internships from Greenhouse and Ashby**, scores every
+description with a scam detector trained on **17,880 real postings**, and quotes the exact
+phrase behind each warning. **0.990 ROC-AUC / 0.931 PR-AUC** on 3,576 held-out ads, with the
+threshold chosen on validation only. Listings that disappear from a full board are marked
+removed; nothing is seeded or faked.
 
 ---
 
