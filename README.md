@@ -4,8 +4,7 @@ Third-year B.Tech Data Science & AI student in Chennai. I build analyses that en
 decision, not a notebook that ends in a chart.
 
 **Currently:** data analytics intern at ElevanceSkills (project-based program).
-**Looking for:** a paid Data Analyst / Data Science internship — remote, or Chennai /
-Bengaluru on-site.
+**Looking for:** a paid data, AI or ML internship — remote, or Chennai / Bengaluru on-site.
 
 **[Portfolio →](https://sanakasripathirao.github.io)** · everything on one page, with the numbers.
 
